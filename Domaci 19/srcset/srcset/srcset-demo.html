@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Srcset demo page</title>
+    <link rel="stylesheet" href="srcset.css">
+</head>
+<body>
+<section class="performance-related">
+    <img alt="perf"
+         src="https://placehold.co/300x300?text=Ova+slika+je+300+x+300+iz+src+atributa"
+         srcset="
+             https://placehold.co/400x400?text=Ova+slika+je+400+x+400+iz+srcset+atributa 400w,
+             https://placehold.co/600x600?text=Ova+slika+je+600+x+600+iz+srcset+atributa 600w,
+             https://placehold.co/800x800?text=Ova+slika+je+800+x+800+iz+srcset+atributa 800w,
+"
+         sizes="
+             (min-width: 1200px) 800px,
+             (min-width: 768px) 600px,
+             400px
+"
+    />
+</section>
+<section class="design-related">
+    <picture>
+        <source
+                srcset="https://placehold.co/600x200?text=600+x+200+pejzaz"
+                media="(min-width: 768px)"
+        />
+        <source
+                srcset="https://placehold.co/200x800?text=200+x+800+portret"
+                media="(min-width: 576px)"
+        />
+        <img
+                src="https://placehold.co/100x400?text=100+x+400+portret"
+                alt="art-direction"
+        />
+    </picture>
+</section>
+<!--<section class="forma">-->
+<!--    <form action="#">-->
+<!--        <input type="text" name="name" placeholder="Name" />-->
+<!--        <input type="email" name="email" placeholder="Email address" />-->
+<!--        <input type="phone" name="phone" placeholder="Phone number" />-->
+<!--        <textarea name="text" placeholder="Text..." rows="4"></textarea>-->
+<!--        <button type="submit">-->
+<!--            <i class="fas fa-paper-plane"></i>-->
+<!--            <p>Submit now</p>-->
+<!--        </button>-->
+<!--    </form>-->
+<!--    <div class="wrapper">-->
+<!--        <a href="#" class="image-nav-button prev">Prethodno</a>-->
+<!--        <a href="#" class="image-nav-button next">Naredno</a>-->
+<!--    </div>-->
+<!--</section>-->
+</body>
+</html>
